@@ -36,7 +36,7 @@ apt -y clean
 apt -y autoremove
 
 
-curl -L -o swig-2.0.4.tar.gz https://exasol-script-languages-dependencies.s3.eu-central-1.amazonaws.com/swig-2.0.4.tar.gz && \
+curl -L -o swig-2.0.4.tar.gz https://dli4ip9yror05.cloudfront.net/swig-2.0.4.tar.gz && \
     tar zxf swig-2.0.4.tar.gz && \
     (cd swig-2.0.4 && ./configure --prefix=/usr && make && make install) && \
     rm -rf swig-2.0.4 swig-2.0.4.tar.gz
